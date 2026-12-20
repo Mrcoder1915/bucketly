@@ -1,0 +1,37 @@
+{
+  "name": "bucketly",
+  "version": "0.1.0",
+  "description": "Tiny, type-safe TypeScript helpers for counting, grouping, and ranking items in arrays, with zero dependencies.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "test": "vitest run"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "group-by",
+    "count-by",
+    "array",
+    "utility",
+    "typescript"
+  ],
+  "author": "Mrcoder1915",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "devDependencies": {
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
